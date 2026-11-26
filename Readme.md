@@ -271,3 +271,16 @@ Options:
   -q, --quiet           Mute all messages except for errors.
   -g, --gameonly        Only extracts the DATA partition.
 ```
+
+<!-- station-x-repository-guide:start -->
+
+## Guía de esta copia
+
+### Mapa de la revisión
+[Source](./Source) contiene el código, [Externals](./Externals) las dependencias incluidas y [CMakeLists.txt](./CMakeLists.txt) la configuración de compilación. La guía original distingue Windows, Linux y macOS. [AndroidSetup.md](./AndroidSetup.md) documenta el entorno móvil.
+### Compilación y diagnóstico
+Sigue los requisitos de tu plataforma y prepara un directorio de compilación propio. Registra revisión, sistema operativo y configuración gráfica al reproducir un problema. Las muestras de diagnóstico se preparan con medios de los que dispones legítimamente.
+### Colaboración
+Consulta [Contributing.md](./Contributing.md) y [COPYING](./COPYING). Al comparar comportamiento con una versión oficial, registra ambas revisiones.
+
+<!-- station-x-repository-guide:end -->
